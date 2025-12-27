@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dog Kennel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen p-4">
+
+<h1 class="text-3xl font-bold mb-4">🐶 Dog Kennel</h1>
+
+<button onclick="giveDailyReward()" class="bg-yellow-600 text-white px-4 py-2 rounded mb-4">
+  Claim Daily Reward
+</button>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+  <button onclick="startFetchGame()" class="bg-blue-600 text-white px-4 py-3 rounded">🎾 Fetch Game</button>
+  <button onclick="startBoneHunt()" class="bg-green-600 text-white px-4 py-3 rounded">🦴 Bone Hunt</button>
+</div>
+
+<div class="bg-white p-4 rounded shadow mb-6">
+  <h2 class="text-xl font-bold mb-2">Breed Dogs</h2>
+  <button onclick="breedDogs(dogs[0], dogs[1])" class="bg-pink-600 text-white px-4 py-2 rounded">
+    Breed Starter Dogs
+  </button>
+</div>
+
+<script src="storage.js"></script>
+<script src="genetics.js"></script>
+<script src="leaderboard.js"></script>
+<script src="payments.js"></script>
+<script src="ads.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

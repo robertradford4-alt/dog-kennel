@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Capacitor / Android / iOS build outputs
+android/build/
+android/.gradle/
+android/.idea/
+android/capacitor-cordova-android-plugins/
+android/app/build/
+ios/Pods/
+ios/build/
+
+# Web build folder if you want to generate in CI
+www/

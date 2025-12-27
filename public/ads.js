@@ -1,0 +1,1 @@
+// AdMob placeholder for Capacitor

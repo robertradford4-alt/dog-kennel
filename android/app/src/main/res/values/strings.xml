@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Dog Kennel</string>
+    <string name="title_activity_main">Dog Kennel</string>
+    <string name="package_name">com.rober.dogkennel</string>
+    <string name="custom_url_scheme">com.rober.dogkennel</string>
+</resources>
